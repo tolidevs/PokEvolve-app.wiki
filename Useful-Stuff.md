@@ -5,4 +5,5 @@ git fetch origin
 
 # Merge in the commits from the remote to your local branch
 # If anything needs merging, this will open a text editor
+git fetch
 git merge origin/master master
